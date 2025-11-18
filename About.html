@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <!-- NAVBAR -->
+    <header>
+        <div class="logo"><i>MOONLIGHT TECHNOLOGIES</i></div>
+
+        <!-- HAMBURGER ICON -->
+        <div class="hamburger" onclick="toggleMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <nav id="nav-menu">
+            <a href="index.html" onclick="closeMenu()">Home</a>
+            <a href="About.html" onclick="closeMenu()">About</a>
+            <a href="#skills" onclick="closeMenu()">Skills</a>
+            <a href="#projects" onclick="closeMenu()">Projects</a>
+            <a href="#contact" onclick="closeMenu()">Contact</a>
+        </nav>
+    </header>
+    <section class="abt">
+        <h2>Helping the World Interact</h2>
+    <p>About Me
+
+Welcome to my creative and digital world. My name is [Your Name], and I am a passionate Web Developer, UI/UX Designer, and Graphics Designer dedicated to building meaningful digital experiences that connect brands with people. Over the years, I have grown from simply being curious about how websites work to becoming a full-spectrum digital creator capable of transforming ideas into fully functional products.
+
+My journey started with a fascination for technology, design, and how both can merge beautifully to shape how users interact with the online world. Today, that curiosity has evolved into a career where I craft responsive, clean, and user-friendly websites—guided by solid principles of UI/UX and powered by modern development tools.
+
+What I Do
+
+I specialize in creating websites and digital interfaces that not only look good but feel good to use. My focus areas include:
+
+💻 Web Development
+
+I build modern, responsive, and high-performance websites using core languages and tools such as HTML, CSS, JavaScript, and other front-end technologies. I understand the importance of clean code, smooth animations, accessibility, mobile optimization, and intuitive layouts. Whether it’s a landing page, a portfolio, a business website, or a full interface, I bring structure, functionality, and design together to create seamless digital experiences.
+
+🎨 UI/UX Design
+
+Design to me is more than just colors and layout—it’s about understanding how users think, behave, and interact. I create user-centered interfaces that are visually appealing, consistent, and easy to navigate. From wireframes and prototypes to full interface design systems, I make sure every design decision supports clarity, simplicity, and purpose.
+
+🖌️ Graphics Design & Branding
+
+Beyond websites, I also create professional visual content that enhances brand identity. This includes banners, marketing graphics, illustrations, logos, product mockups, and social media visuals. I believe in creating designs that communicate clearly while staying aligned with a brand’s personality.
+
+My Approach
+
+I approach every project with creativity, patience, and a deep understanding of client goals. My process is simple but effective:
+
+Understand the idea – Every great project starts with a clear vision.
+
+Plan the experience – Mapping out user flow, structure, and design direction.
+
+Design with purpose – Combining creativity with modern design patterns.
+
+Develop with precision – Transforming the design into a fully working solution.
+
+Refine and optimize – Improving performance, responsiveness, and usability.
+
+This workflow helps me deliver work that’s beautiful, functional, and tailored to each client’s needs.
+
+My Values
+
+Creativity: I love exploring fresh ideas and innovative design concepts.
+
+Quality: I pay attention to detail and aim for excellence in every project.
+
+User-centered thinking: Every project is built with the end user in mind.
+
+Growth: I constantly learn new tools, frameworks, and best practices.
+
+Communication: I believe in working closely with clients to bring their vision to life.
+
+Why I Love What I Do
+
+The digital world evolves every single day—and so do I. What excites me most about UI/UX and web development is the balance of logic and creativity. One moment I’m solving problems with code, and the next moment I’m designing something visually inspiring. That combination keeps me motivated, curious, and always improving.
+
+I love turning complex ideas into simple solutions, building interfaces that users enjoy, and crafting designs that leave a strong impression. Every project teaches me something new and pushes me to grow.
+
+Looking Ahead
+
+My goal is to continue expanding my skills, collaborating with brands and clients, and building digital experiences that make people’s lives easier and more enjoyable. Whether it’s designing a brand identity, developing a full website, or crafting a user interface from scratch—I am always ready to bring ideas to life.
+
+If you’re looking for a creative mind with strong technical skills, a passion for design, and a dedication to quality, I would love to work with you.</p><br>
+</section>
+<section class="dev">
+    <img src="web developer 1.png" alt="dev 1">
+    <img src="develop pic 2.png" alt="dev 2" class="dev2">
+    <img src="develop pic 3.png" alt="dev 3">
+</section>
+<!-- SKILLS -->
+    <section id="skills" class="skills">
+        <h2>My Skills</h2>
+
+        <div class="skill-box">
+            <div class="skill-card">HTML</div>
+            <div class="skill-card">CSS</div>
+            <div class="skill-card">JavaScript</div>
+            <div class="skill-card">UI/UX Design</div>
+            <div class="skill-card">Graphic Design</div>
+            <div class="skill-card">Responsive Design</div>
+        </div>
+    </section>
+<script>
+        function toggleMenu() {
+            document.getElementById("nav-menu").classList.toggle("active");
+            document.querySelector(".hamburger").classList.toggle("open");
+        }
+
+        function closeMenu() {
+            document.getElementById("nav-menu").classList.remove("active");
+            document.querySelector(".hamburger").classList.remove("open");
+        }
+    </script>
+</body>
+</html>

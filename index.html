@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moonlight | Web Developer & Designer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <div class="logo"><i>MOONLIGHT TECHNOLOGIES</i></div>
+
+        <!-- HAMBURGER ICON -->
+        <div class="hamburger" onclick="toggleMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <nav id="nav-menu">
+            <a href="#home" onclick="closeMenu()">Home</a>
+            <a href="About.html" onclick="closeMenu()">About</a>
+            <a href="#skills" onclick="closeMenu()">Skills</a>
+            <a href="#projects" onclick="closeMenu()">Projects</a>
+            <a href="#contact" onclick="closeMenu()">Contact</a>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero">
+        <div class="hero-img">
+            <img src="moonlight pics.jpg" alt="Your Photo">
+        </div>
+        <div class="hero-text">
+            <h1>Moonlight Tech.</h1>
+            <h2>Web Developer • UI/UX Designer • Graphic Designer</h2>
+            <p>I build clean, modern, and responsive digital experiences. I specialize in UI/UX design, front-end development and graphic design, helping brands deliver strong digital presence across all platforms.</p>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="about">
+        <h2>About Moonlight Tech.</h2>
+        <p>Moonlight Technologies is s very versatile and passionate Web Developer with strong expertise in UI/UX design, front-end development, and graphic design. I specialize in creating clean, modern, and user-centered digital experiences that are both visually appealing and highly functional.
+
+With experience across HTML, CSS, JavaScript, responsive design, and modern frameworks, I build websites that are optimized for performance, accessibility, and seamless interaction on all devices. My UI/UX background helps me design interfaces that focus on clarity, consistency, and intuitive navigation, while my graphic design skills allow me to deliver strong branding and polished visuals across every project.
+
+I enjoy turning ideas into fully realized products—whether that’s a landing page, a complete website, a web app interface, or digital graphics. I’m committed to continuous learning, adapting to new tools, and delivering professional work that blends creativity with solid technical execution.</p>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="skills">
+        <h2>My Skills</h2>
+
+        <div class="skill-box">
+            <div class="skill-card">HTML</div>
+            <div class="skill-card">CSS</div>
+            <div class="skill-card">JavaScript</div>
+            <div class="skill-card">UI/UX Design</div>
+            <div class="skill-card">Graphic Design</div>
+            <div class="skill-card">Responsive Design</div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact">
+        <h2>Contact Me</h2>
+        <p>Email: <strong>moonlight45678900@gmail.com</strong></p>
+        <p>Phone: <strong>07048433648</strong></p>
+    </section>
+    <footer class="ft">
+        <p>&copy; 2025 Moonlight.Tech All Rights Reserved.</p>
+    </footer>
+
+    <!-- MOBILE MENU SCRIPT -->
+    <script>
+        function toggleMenu() {
+            document.getElementById("nav-menu").classList.toggle("active");
+            document.querySelector(".hamburger").classList.toggle("open");
+        }
+
+        function closeMenu() {
+            document.getElementById("nav-menu").classList.remove("active");
+            document.querySelector(".hamburger").classList.remove("open");
+        }
+    </script>
+
+</body>
+</html>
+</html>
